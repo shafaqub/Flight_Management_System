@@ -1,0 +1,6 @@
+404,Lahore,12:00,6,Delayed
+101,Lahore,09:00,1.5,Delayed
+102,Karachi,10:15,2,Delayed
+103,Islamabad,13:45,1.2,Landed
+104,Islamabad,15:00,2.8,Scheduled
+105,Multan,18:20,1.7,Delayed
